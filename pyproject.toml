@@ -1,0 +1,12 @@
+[project]
+name = "vk-streamer-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiofiles>=24.1.0",
+    "fastapi[standard]>=0.128.0",
+    "loguru>=0.7.3",
+    "vkbottle>=4.6.2",
+]

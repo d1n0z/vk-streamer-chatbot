@@ -1,0 +1,69 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+data/*
+dist/
+wheels/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Logs and local runtime files
+*.log
+logs/
+*.pid
+*.sqlite3
+
+# dotenv
+.env
+.env.*
+
+# Aerich migrations
+migrations/
+
+# MyPy / Pyright / Pyre / coverage
+.mypy_cache/
+.pytype/
+.pyre/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.amazonq
+
+# macOS / Linux
+.DS_Store
+*.swp
+*.swo
+
+# Node stuff
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# pyproject build artifacts (PEP 517/518)
+__pypackages__/
+
+# local scripts
+Makefile
+make.local
