@@ -8,5 +8,5 @@ __ALL__ = [
 
 async def init():
     for manager in __ALL__:
-        if hasattr("init", manager):
+        if hasattr(manager, "init"):
             await manager.init()

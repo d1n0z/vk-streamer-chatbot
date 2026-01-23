@@ -7,6 +7,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import PlainTextResponse, RedirectResponse
 from loguru import logger
 
+from src.core import managers
 from src.core.config import settings
 from src.core.logging import setup_logs
 from src.vkbot.bot import bot as vkbot
@@ -17,6 +18,8 @@ setup_logs()
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    await managers.init()
+
     load_vkbot()
 
     logger.info("Lifespan startup complete, entering yield")
