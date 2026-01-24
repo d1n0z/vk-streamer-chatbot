@@ -16,7 +16,7 @@ def get_payload_cmd(message: Message):
         payload = message.get_payload_json()
         if not isinstance(payload, dict):
             payload = json.loads(payload or "")
-        if isinstance(payload, dict):
+        if isinstance(payload, dict) and "cmd" in payload:
             return payload["cmd"]
     return None
 
